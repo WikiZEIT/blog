@@ -40,6 +40,8 @@ Poza oficjalnymi kanałami fundacji istnieją miejsca tworzone przez pasjonatów
   (WP:KI), edukujemy rynek w zakresie etycznego SEO oraz pokazujemy, jak poprawnie (i zgodnie z
   zasadami społeczności) współpracować z encyklopedią bez narażania się na blokady.
 
+* **[Humanistyka.dev](https://blog.humanistyka.dev/tag/wikipedia)**: Blog prowadzony przez Marcina Wilkowskiego, pisze m.in. o Wikipedii.
+
 * **[The Signpost](https://signpost.news/)**: Choć technicznie jest to wewnętrzna, anglojęzyczna
   gazeta społeczności angielskiej Wikipedii, w praktyce działa jak profesjonalny, niezależny portal
   dziennikarski. Od lat publikuje dogłębne śledztwa, analizuje globalne trendy, zmiany w
