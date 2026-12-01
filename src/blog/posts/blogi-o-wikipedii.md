@@ -33,14 +33,17 @@ podsumowania działań projektów partnerskich.
 
 ## Niezależne projekty i perspektywa ekspercka
 
-Poza oficjalnymi kanałami fundacji istnieją miejsca tworzone przez pasjonatów i profesjonalistów, którzy patrzą na Wikipedię pod kątem technologicznym, etycznym lub marketingowym.
+Poza oficjalnymi kanałami fundacji istnieją miejsca tworzone przez pasjonatów i profesjonalistów,
+którzy patrzą na Wikipedię pod kątem technologicznym, etycznym lub marketingowym.
 
 * **[WikiZEIT](https:wikizeit.edu.pl)**: Nasz własny projekt edukacyjny. Na łamach WikiZEIT skupiamy
   się na demistyfikacji mechanizmów Wikipedii. Analizujemy reguły dotyczące Konfliktu Interesów
   (WP:KI), edukujemy rynek w zakresie etycznego SEO oraz pokazujemy, jak poprawnie (i zgodnie z
   zasadami społeczności) współpracować z encyklopedią bez narażania się na blokady.
 
-* **[Humanistyka.dev](https://blog.humanistyka.dev/tag/wikipedia)**: Blog o technologiach z perspektywy humanistycznej, prowadzony przez Marcina Wilkowskiego oraz Jacka Mańko. W serwisie można także znaleźć informacje o Wikipedii.
+* **[Humanistyka.dev](https://blog.humanistyka.dev/tag/wikipedia)**: Blog o technologiach z
+  perspektywy humanistycznej, prowadzony przez Marcina Wilkowskiego oraz Jacka Mańko. W serwisie
+  można także znaleźć informacje o Wikipedii.
 
 * **[The Signpost](https://signpost.news/)**: Choć technicznie jest to wewnętrzna, anglojęzyczna
   gazeta społeczności angielskiej Wikipedii, w praktyce działa jak profesjonalny, niezależny portal
