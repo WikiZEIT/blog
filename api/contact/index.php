@@ -32,6 +32,12 @@ if (empty($name) || !$email || empty($subject) || empty($message)) {
     exit;
 }
 
+if (isBlockedEmailDomain($email)) {
+    logBotAttempt('contact', ['blocked_domain' => $email]);
+    header('Location: ' . buildRedirectUrl($redirectUrl, 'bot_error', 'contact'));
+    exit;
+}
+
 // Build plain text email body (matching szkolenia format)
 $body = "Wiadomość ze strony " . WIKIZEIT_URL . ":\n\n";
 $body .= "From: " . $name . " <" . $email . ">\n";

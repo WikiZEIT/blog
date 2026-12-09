@@ -28,6 +28,17 @@ function generateToken() {
     return bin2hex(random_bytes(32));
 }
 
+// Email domains blocked across all forms (spam/bot sources)
+define('BLOCKED_EMAIL_DOMAINS', [
+    'agent.qq.com',
+]);
+
+// Check if an email's domain is on the blocked list
+function isBlockedEmailDomain($email) {
+    $domain = strtolower(substr(strrchr($email, '@'), 1));
+    return in_array($domain, BLOCKED_EMAIL_DOMAINS, true);
+}
+
 // Check if mail() can actually send
 function isMailAvailable() {
     if (!function_exists('mail')) {

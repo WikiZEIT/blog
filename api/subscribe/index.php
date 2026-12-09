@@ -28,6 +28,12 @@ if (!$email) {
     exit;
 }
 
+if (isBlockedEmailDomain($email)) {
+    logBotAttempt('subscribe', ['blocked_domain' => $email]);
+    header('Location: ' . buildRedirectUrl($redirectUrl, 'bot_error'));
+    exit;
+}
+
 // Check if email already exists
 $stmt = $db->prepare('SELECT verified FROM subscribers WHERE email = :email');
 $stmt->bindValue(':email', $email, SQLITE3_TEXT);
