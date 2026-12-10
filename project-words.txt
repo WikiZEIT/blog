@@ -74,6 +74,7 @@ marketerów
 researchu
 freelancerskim
 poemisyjny
+smartfona
 
 # Polish words missing from dictionary
 Inicjalizacja
