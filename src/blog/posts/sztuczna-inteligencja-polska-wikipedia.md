@@ -17,6 +17,8 @@ funkcjonowaniem i edytowaniem encyklopedii).
 Impulsem była pilna potrzeba uregulowania zasad korzystania ze sztucznej inteligencji (SI) podczas
 pisania haseł w polskiej Wikipedii.
 
+<!-- ToC -->
+
 ## Zasady korzystania z AI w Angielskiej Wikipedii
 
 W wersji anglojęzycznej [generowanie i przeredagowywanie treści artykułów przez AI zostało
