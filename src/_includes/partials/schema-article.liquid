@@ -22,7 +22,12 @@
       "datePublished": "{{ date | dateFormat: 'iso' }}",
       "dateModified": "{% if modified %}{{ modified | dateFormat: 'iso' }}{% else %}{{ date | dateFormat: 'iso' }}{% endif %}",
       "publisher": { "@id": "{{ site.url }}/#organization" },
-      "author": { "@id": "{{ person['@id'] }}" },
+      "author": {
+        "@id": "{{ person['@id'] }}",
+        "@type": "Person",
+        "name": "{{ person.name }}",
+        "url": "{{ person.url }}"
+      },
       "headline": "{{ title }}",
       {% if featuredImage %}"image": {
         "@type": "ImageObject",
