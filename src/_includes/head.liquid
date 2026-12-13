@@ -25,9 +25,11 @@
 <meta property="og:image:width" content="{{ ogImageWidth | default: 1200 }}" />
 <meta property="og:image:height" content="{{ ogImageHeight | default: 630 }}" />
 {% if layout == 'layouts/article.liquid' %}
+{% assign authorKey = author | default: site.author %}
+<meta name="author" content="{{ users[authorKey].fullname | default: authorKey }}" />
 <meta property="article:published_time" content="{{ date | dateFormat: 'iso' }}" />
 {% if modified %}<meta property="article:modified_time" content="{{ modified | dateFormat: 'iso' }}" />{% endif %}
-<meta property="article:author" content="{{ site.url }}/autor/{{ author | default: site.author }}/" />
+<meta property="article:author" content="{{ site.url }}/autor/{{ authorKey }}/" />
 {% endif %}
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
