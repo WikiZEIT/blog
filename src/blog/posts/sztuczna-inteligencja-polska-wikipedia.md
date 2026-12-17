@@ -81,7 +81,7 @@ konspektach, parafrazowaniu czy kodzie) i nie miała mocy obowiązującej zasady
 ## Zakończenie głosowania
 
 Głosowanie zakończyło się 16 grudnia. Przyjęty został restrykcyjny wariant, nie wolno używać
-sztucznej inteligencji w polskiej Wikipedia.
+sztucznej inteligencji w polskiej Wikipedii.
 
 ![Tablica ogłoszeń z 16 grudnia z wynikami głosowania na temat użycia AI w polskiej
 Wikipedii](/img/wikipedia-ai-01.webp)
@@ -91,7 +91,7 @@ Dodatkowo pojawił się także banner ostrzegawczy przy każdej edycji stron:
 ![Ostrzeżenie o użyciu generatywnej sztucznej inteligencji w polskiej
 Wikipedii](/img/wikipedia-ai-02.webp)
 
-Powyższe ostrzeżenie (domyślnie włączone dla wszystkich) można wyłączyć w ustawieniach.
+Powyższe ostrzeżenie (domyślnie włączone dla wszystkich) można wyłączyć w ustawieniach:
 
 ![Ustawienie umożliwiające wyłączenie ostrzeżenie o użyciu Sztucznej inteligencji w polskiej
 Wikipedii](/img/wikipedia-ai-03.webp)
