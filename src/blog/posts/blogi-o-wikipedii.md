@@ -36,7 +36,7 @@ podsumowania działań projektów partnerskich.
 Poza oficjalnymi kanałami fundacji istnieją miejsca tworzone przez pasjonatów i profesjonalistów,
 którzy patrzą na Wikipedię pod kątem technologicznym, etycznym lub marketingowym.
 
-* **[WikiZEIT](https:wikizeit.edu.pl)**: Nasz własny projekt edukacyjny. Na łamach WikiZEIT skupiamy
+* **[WikiZEIT](https://wikizeit.edu.pl)**: Nasz własny projekt edukacyjny. Na łamach WikiZEIT skupiamy
   się na demistyfikacji mechanizmów Wikipedii. Analizujemy reguły dotyczące Konfliktu Interesów
   (WP:KI), edukujemy rynek w zakresie etycznego SEO oraz pokazujemy, jak poprawnie (i zgodnie z
   zasadami społeczności) współpracować z encyklopedią bez narażania się na blokady.
