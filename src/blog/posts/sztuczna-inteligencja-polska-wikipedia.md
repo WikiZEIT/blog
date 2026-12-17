@@ -8,6 +8,11 @@ description: "Czy można używać LLM-ów (dużych modeli językowych) do tworze
 author: jcubic
 ---
 
+**TL;DR**: Nie wolno używać sztucznej inteligencji do pisania artykułów w polskiej
+Wikipedii. Analogicznie jak jest to w angielskiej wersji językowej. Zasady można znaleźć na stronie
+[Wikipedia:Zasady stosowania sztucznej
+inteligencji](https://pl.wikipedia.org/wiki/Wikipedia:Zasady_stosowania_sztucznej_inteligencji)
+
 28 października 2026 roku jeden z administratorów polskiej Wikipedii,
 [Sssine21](https://pl.wikipedia.org/wiki/Wikipedysta:Sssine21), [rozpoczął dyskusję w
 Kawiarence](https://pl.wikipedia.org/wiki/Wikipedia:Kawiarenka/Zasady#c-Sssine21-20261028222600-Sztuczna_inteligencja)
@@ -72,3 +77,18 @@ wyszła ona jednak poza status roboczej propozycji. Zawierała jedynie wstępne 
 (zakazujące m.in. wklejania gotowych tekstów z AI do artykułów, ale dopuszczające pomoc przy
 konspektach, parafrazowaniu czy kodzie) i nie miała mocy obowiązującej zasady. Dopiero narastająca w
 2026 roku fala masowo generowanych artykułów zmusiła społeczność do wypracowania wiążących zasad.
+
+## Zakończenie głosowania
+
+Głosowanie zakończyło się 16 grudnia. Przyjęty został restrykcyjny wariant, nie wolno używać
+sztucznej inteligencji w polskiej Wikipedia.
+
+![Tablica ogłoszeń z 16 grudnia z wynikami głosowania na temat użycia AI w polskiej Wikipedii](/img/wikipedia-ai-01.png)
+
+Dodatkowo pojawił się także banner ostrzegawczy przy każdej edycji stron:
+
+![Ostrzeżenie o użyciu generatywnej sztucznej inteligencji w polskiej Wikipedii](/img/wikipedia-ai-02.png)
+
+Powyższe ostrzeżenie (domyślnie włączone dla wszystkich) można wyłączyć w ustawieniach.
+
+![Ustawienie umożliwiające wyłączenie ostrzeżenie o użyciu Sztucznej inteligencji w polskiej Wikipedii](/img/wikipedia-ai-03.png)
